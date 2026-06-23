@@ -1,0 +1,26 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "RiiNRcDKdmDSNp9FVoJnX"
+uri = "file://artifacts/hms-dogs/dist/K9-HMS-Standalone.tar.gz"
+type = "unspecified"
+title = "K9-HMS-Standalone (License Protected)"
+
+[[outputs]]
+id = "emRb885PJhhmpp5pJCrXK"
+uri = "file://artifacts/hms-dogs/K9-HMS-Standalone.tar.gz"
+type = "unspecified"
+title = "K9-HMS-Standalone.tar.gz"
+
+[[outputs]]
+id = "O_jYDrtqv39iTJWR3ZZcn"
+uri = "file://artifacts/hms-dogs/FoobarDigital-KeyGen.tar.gz"
+type = "unspecified"
+title = "FoobarDigital-KeyGen.tar.gz (Updated — History Save Ho Gi)"
+
+[[outputs]]
+id = "mtcdnfHwKCw37ZbTgBzI2"
+uri = "file://K9-HMS-v1.zip"
+type = "unspecified"
+title = "K9 HMS — Full Lab Reports Restored"

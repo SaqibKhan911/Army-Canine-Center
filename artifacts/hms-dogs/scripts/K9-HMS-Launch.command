@@ -1,0 +1,27 @@
+#!/bin/bash
+DIR="$(cd "$(dirname "$0")" && pwd)"
+HTML="$DIR/index.html"
+
+# Try Google Chrome
+CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+if [ -f "$CHROME" ]; then
+  "$CHROME" --app="file://$HTML" &
+  exit 0
+fi
+
+# Try Chromium
+CHROMIUM="/Applications/Chromium.app/Contents/MacOS/Chromium"
+if [ -f "$CHROMIUM" ]; then
+  "$CHROMIUM" --app="file://$HTML" &
+  exit 0
+fi
+
+# Try Microsoft Edge
+EDGE="/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"
+if [ -f "$EDGE" ]; then
+  "$EDGE" --app="file://$HTML" &
+  exit 0
+fi
+
+# Fallback: open in default browser
+open "$HTML"

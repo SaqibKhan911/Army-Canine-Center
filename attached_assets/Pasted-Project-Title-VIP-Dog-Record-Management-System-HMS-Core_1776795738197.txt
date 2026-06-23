@@ -1,0 +1,56 @@
+Project Title: VIP Dog Record Management System (HMS)
+
+Core Objective:
+Build a high-end, full-offline Flutter application for a "Dog Record Management System" based on provided medical categories. The app must feature a premium Glassmorphism UI, smooth animations, and a local PDF generation system.
+
+1. Design & UI/UX (The "VIP" Look)
+
+Theme: Glassmorphism UI. Use semi-transparent cards with blur effects and soft glowing borders.
+
+Animations: Use the AnimateDo or Lottie library for "VIP" feel. Categories should slide in with a fade effect.
+
+Navigation: A fixed Vertical Sidebar (TabBar) on the left (for tablets/wide screens) or a stylish side drawer for mobile. This will contain all 10 main categories.
+
+2. Main Categories (Sidebar Items)
+
+App mein ye 10 tabs honi chahiye aur har tab par click karne se uske sub-inputs open hon ge:
+
+Biodata: Inputs for Name, ID, Breed (Dropdown: GSD, Lab, BM), Sex, Age, Breeding, Training (Dropdown: AESD, War Dog, etc.), Length, Height, and Weight.
+
+Brief History: Multi-line text field for historical notes.
+
+Vaccination & Deworming: Checklists based on age (6wk, 9wk, 12wk, 15wk, Annual) with specific medicine names like Canishot, Hipra dog, and Zental.
+
+Vital Signs: Numeric inputs for Temp, Pulse, Resp, and CRT.
+
+Clinical Signs: Multi-select chips/checkboxes for symptoms: Feeding (Normal/Low/Off), Vomiting, Diarrhea, Dullness, Lameness, etc.
+
+Lab Reports: Structured numeric fields for CBC, LFT, Lipid Profile, RFT, and hormone tests (TSH, T4) with their normal reference ranges shown as hints.
+
+Ultrasound (U/S): Status selectors for Reproductive system (Pregnancy diagnosis), Liver, Kidney, and Spleen.
+
+X-Ray: Condition reports for Skull, Neck, Vertebrae, and Limbs (Normal/Fracture/Trauma).
+
+Treatment/Pharmacy: A searchable dropdown list containing all medicines (e.g., Paracetamol, Amoxicillin, Ceftriaxone) with their PVMS numbers.
+
+Final Summary: A check-off section and a "Generate Report" button.
+
+3. Key Technical Features
+
+Full Offline Storage: Use Hive or SQLite for local data persistence. Data must remain saved even if the app is closed.
+
+Search & History: A "Record History" screen where the user can search saved dogs by Name or ID No.
+
+Dog Profile View: Every dog should have a "Profile Page" showing its full history and medical records.
+
+PDF Generation: On the final step, use the pdf and printing package to create a professional medical report. This PDF should be saveable to the local storage (Downloads folder).
+
+Data Safety (Backup/Restore): Add a feature to export the database as a .json or .db file to the phone's internal storage so it can be restored if the app is reinstalled.
+
+4. Logic & Workflow
+
+Step-by-step data entry: User fills one category, clicks "Save & Next," and moves to the next.
+
+All data is stored locally on each "Save" action.
+
+Final "Generate PDF" combines all 10 categories into one clean document.
